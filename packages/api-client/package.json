@@ -13,7 +13,7 @@
   },
   "dependencies": {
     "@teleb/server": "workspace:*",
-    "hono": "^4.13.22"
+    "hono": "^5.0.0"
   },
   "devDependencies": {
     "@teleb/config": "workspace:*",
